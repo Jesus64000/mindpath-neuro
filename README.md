@@ -39,8 +39,9 @@
 
 ```mermaid
 graph LR
-    SPA["Frontend PWA - React 19 + Zustand"] -->|"Axios + JWT"| API["Backend API - Express 5"]
-    SPA <-->|"WebRTC"| ZEGO["ZegoCloud UIKit"]
+    SPA["Frontend PWA - React 19 + Zustand"] -->|Axios + JWT| API["Backend API - Express 5"]
+    SPA -->|WebRTC| ZEGO["ZegoCloud UIKit"]
+    ZEGO -->|WebRTC| SPA
     API --> DB[("MySQL - mysql2")]
     API --> GROQ["Groq SDK - Resumenes SOAP"]
     API --> MAIL["Nodemailer"]
