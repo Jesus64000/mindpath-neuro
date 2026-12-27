@@ -88,8 +88,10 @@ mindpath-neuro/
 │   ├── verify_and_sync_db.js   # Sincronización de esquema (npm run sync-db)
 │   └── server.js               # Punto de entrada (puerto 3000)
 ├── docs/                       # Documentación técnica, manuales y SQL
-├── GUIA_EXPLICATIVA_SISTEMA.md # Visión funcional del sistema
-└── SPRINT_42_MODELO_REEMBOLSO.md
+│   ├── sql/                    # Scripts SQL de actualización incremental
+│   ├── GUIA_EXPLICATIVA_SISTEMA.md
+│   └── SPRINT_42_MODELO_REEMBOLSO.md
+└── scripts/                    # Utilidades de diagnóstico y migración (JS)
 ```
 
 ---
@@ -155,8 +157,8 @@ npm run dev
 | [`docs/manual_instalacion.md`](docs/manual_instalacion.md) | Guía detallada de instalación. |
 | [`docs/guia_actualizacion.md`](docs/guia_actualizacion.md) | Procedimiento de actualización y migraciones. |
 | [`docs/db_mindpath.sql`](docs/db_mindpath.sql) | Esquema SQL de referencia. |
-| [`GUIA_EXPLICATIVA_SISTEMA.md`](GUIA_EXPLICATIVA_SISTEMA.md) | Explicación funcional de módulos y flujos. |
-| [`SPRINT_42_MODELO_REEMBOLSO.md`](SPRINT_42_MODELO_REEMBOLSO.md) | Especificación del modelo de reembolso. |
+| [`docs/GUIA_EXPLICATIVA_SISTEMA.md`](docs/GUIA_EXPLICATIVA_SISTEMA.md) | Explicación funcional de módulos y flujos. |
+| [`docs/SPRINT_42_MODELO_REEMBOLSO.md`](docs/SPRINT_42_MODELO_REEMBOLSO.md) | Especificación del modelo de reembolso. |
 
 ---
 
