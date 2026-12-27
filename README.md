@@ -38,11 +38,11 @@
 ## 🏗️ Arquitectura
 
 ```mermaid
-flowchart LR
-    SPA["Frontend PWA<br/>React 19 + Zustand + Vite"] -->|"Axios + JWT"| API["Backend API<br/>Node.js + Express 5"]
+graph LR
+    SPA["Frontend PWA - React 19 + Zustand"] -->|"Axios + JWT"| API["Backend API - Express 5"]
     SPA <-->|"WebRTC"| ZEGO["ZegoCloud UIKit"]
-    API --> DB[("MySQL<br/>mysql2")]
-    API --> GROQ["Groq SDK<br/>Resúmenes SOAP"]
+    API --> DB[("MySQL - mysql2")]
+    API --> GROQ["Groq SDK - Resumenes SOAP"]
     API --> MAIL["Nodemailer"]
 ```
 
